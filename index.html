@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nagasaki Films — Автомобильные фильмы и эдиты</title>
+<meta name="description" content="Ночные заезды, свет на мокром асфальте и уличные машины. Коллекция автомобильных фильмов и эдитов Nagasaki Films.">
+<meta name="theme-color" content="#090b0e"><meta property="og:title" content="Nagasaki Films"><meta property="og:description" content="Автомобильные фильмы и эдиты в 3D">
+<link rel="icon" href="/mark.svg"><link rel="preload" as="image" href="/covers/corsa.jpg">
+</head><body>
+<header><a class="brand" href="/" aria-label="Nagasaki Films, главная"><img src="/mark.svg" alt="">Nagasaki <span>Films</span></a>
+<nav><a href="#works">Видео</a><button id="about-open">О проекте</button><button id="site-share" class="ghost" title="Поделиться сайтом" aria-label="Поделиться сайтом"><i data-icon="share"></i><span>Поделиться</span></button></nav></header>
+<main>
+<section id="hero" class="hero" aria-label="Избранное" aria-roledescription="Карусель">
+<div class="art"><img id="poster" src="/covers/corsa.jpg" alt="" fetchpriority="high"></div>
+<div class="hero-body">
+<div class="feature" aria-live="polite">
+<p class="car" id="car"></p><h1 id="title"></h1>
+<div class="actions"><button id="watch" class="primary"><i data-icon="play"></i>Смотреть</button>
+<span class="runtime" id="runtime"></span></div>
+</div>
+<div class="slide-nav">
+<div class="steps" id="steps"></div>
+<button class="circle" id="prev" aria-label="Предыдущее видео"><i data-icon="prev"></i></button>
+<button class="circle" id="next" aria-label="Следующее видео"><i data-icon="next"></i></button>
+</div>
+</div>
+</section>
+<section class="collection" id="works" aria-labelledby="library">
+<div class="tools"><h2 id="library">Все видео</h2>
+<div id="filters" role="group" aria-label="Категория"><button data-type="all" aria-pressed="true">Все</button><button data-type="film" aria-pressed="false">Фильмы</button><button data-type="edit" aria-pressed="false">Эдиты</button></div>
+</div>
+<p id="library-error" class="note" hidden></p><div id="grid"></div>
+</section>
+</main>
+<footer><span>© Nagasaki Films</span><a href="/studio" aria-label="Студия автора"><i data-icon="settings"></i>Студия автора</a></footer>
+<dialog id="player" aria-labelledby="movie-title">
+<div class="player-head"><div><h2 id="movie-title"></h2><p class="note" id="movie-car"></p></div>
+<div class="player-buttons"><button class="circle" id="movie-share" title="Скопировать ссылку" aria-label="Скопировать ссылку на видео"><i data-icon="copy"></i></button><button class="circle close" title="Закрыть" aria-label="Закрыть"><i data-icon="close"></i></button></div></div>
+<video controls playsinline preload="none"></video>
+<p id="play-error" role="alert" hidden>Не удалось воспроизвести видео. Проверь подключение и открой его снова.</p>
+<div class="after"><button id="again"><i data-icon="again"></i>Сначала</button><button id="skip"><span></span><i data-icon="skip"></i></button></div>
+</dialog>
+<dialog id="about" aria-labelledby="about-h"><button class="close circle" aria-label="Закрыть"><i data-icon="close"></i></button>
+<img src="/mark.svg" alt="" width="44"><h2 id="about-h">Nagasaki Films</h2>
+<p>Я делаю короткие автомобильные фильмы и эдиты в Blender. Собираю локации, выставляю свет и веду камеру от уровня асфальта до крыш ночного города.</p>
+<p>В фильмах можно рассмотреть сам заезд. В эдитах я собираю блики, детали кузова и движения камеры в ритм музыки.</p>
+<button class="primary close">К видео</button></dialog>
+<dialog id="manual" aria-label="Ссылка"><p>Скопируй ссылку</p><input readonly aria-label="Ссылка на видео"><button class="primary close">Закрыть</button></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="/src/main.js"></script></body></html>

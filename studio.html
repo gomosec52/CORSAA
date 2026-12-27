@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Студия автора — Nagasaki Films</title><meta name="robots" content="noindex,nofollow"><link rel="icon" href="/mark.svg"></head>
+<body class="studio">
+<header><a class="brand" href="/"><img src="/mark.svg" alt="">Nagasaki <span>Films</span></a><nav><a href="/">К видео</a><button id="logout" class="ghost" hidden>Выйти</button></nav></header>
+<main>
+<form class="login" id="gate">
+<h2>Студия автора</h2><p class="note">Управляй своей подборкой и добавляй новые ролики.</p>
+<label>Пароль<input id="password" required type="password" autocomplete="current-password"></label>
+<p class="error" id="login-message" role="alert"></p>
+<button class="primary">Войти</button>
+</form>
+<section id="desk" hidden>
+<div class="tools"><h2>Студия автора</h2><button class="primary" id="add"><i data-icon="upload"></i>Добавить видео</button></div>
+<form id="editor" hidden>
+<div>
+<label class="choose"><i data-icon="film"></i>Выбери MP4 или WebM до 2 ГБ
+<input type="file" id="file" required accept="video/mp4,video/webm,.mp4,.webm"></label>
+<div id="preview" hidden><video playsinline muted preload="metadata"></video>
+<label>Кадр для обложки<input type="range" id="frame" min="0" max="1" step="0.05" value="0"></label></div>
+</div>
+<div class="fields">
+<label>Название<input type="text" id="title" maxlength="44" placeholder="Например, Midnight" required></label>
+<label>Машина или подпись<input type="text" id="car" maxlength="80" placeholder="Nissan Silvia S15"></label>
+<label>Категория<select id="genre"><option value="edit">Эдит</option><option value="film">Фильм</option></select></label>
+<label class="inline"><input type="checkbox" id="pin" checked>Показывать на первом экране</label>
+<p class="note">После публикации видео будет доступно по ссылке. Используй ролики и музыку, которые можно публиковать.</p>
+<progress value="0" max="100" hidden></progress><p id="upload-message" role="status"></p>
+<div class="actions"><button class="primary" id="publish" disabled>Опубликовать</button><button type="button" id="cancel">Отмена</button></div>
+</div></form>
+<p id="feedback" role="status"></p><div id="records"></div>
+<p class="note">Скрытие убирает ролик с витрины. Прямая ссылка на публичный файл продолжает работать.</p>
+</section></main>
+<script type="module" src="/src/studio.js"></script></body></html>
